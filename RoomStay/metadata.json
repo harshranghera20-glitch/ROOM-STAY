@@ -1,0 +1,6 @@
+{
+  "name": "RoomStay - Gurugram & Faridabad Room Finder",
+  "description": "Find, negotiate, and settle student and professional rooms in Gurugram & Faridabad with real map guides, verified listings, and direct UPI payments managed by Harsh & Vansh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
